@@ -29,7 +29,7 @@ username and passwords are the credentials from client XMGR instance.
     Download usage report from XMGR which will be downloaded as zip file. This zip will have `QuestionsData.csv` which contains records of the questions that were asked of Watson and the answers it provided.
 Use this to extract a set of questions that were asked to Watson along with the answers it gave.
 
-4. Derive Question-Answer pair file:
+4. Derive Question-Answer pairs:
 
         themis question extract <QuestionsData.csv> > <qa-pairs.csv>
 
