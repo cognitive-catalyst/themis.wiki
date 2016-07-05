@@ -8,7 +8,7 @@ To quantify theoretical upper limit which is composed of question-answering syst
 
 here 'collate_agree.csv' is the combined file with all systems answers for each question. It contains answers from each system along with confidence, judgement, purview, frequency etc for all questions in the test set. system1 and system2 are the name of systems to be combined into single collated file. 
 
-This command will generate output file as 'collate_agree_oracle.csv' which will have unique answers for each question in the test set with best Answering System. 
+This command will generate output file as "collate_agree_oracle.csv" which will have unique answers for each question in the test set with best Answering System. 
 
 Note: this combination command is applicable for more than two systems as well.
 
