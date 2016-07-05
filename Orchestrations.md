@@ -18,6 +18,19 @@ Note: this combination command is applicable for more than two systems as well.
 
 ### Fallback:
 
+    themis analyze fallback <collate_agree.csv> <system1> <system2> > <fallback_output.csv>
+
+here 'collate_agree.csv' is the file from oracle experiment. system1 and system2 will be name of two systems. fallback_output.csv is the output of fallback system.
+
+Fallback will first query system1 if the top class has a confidence threshold above some value t, it will return the answers associated with system1. If the confidence threshold is below t, it will return the answers from system2. The threshold value t is chosen to be optimal for each data-set.
+
 ### Voting:
+
+    themis analyze voting-router <collate_agree.csv> <system1> <system2> > <voting_output.csv>
+
+here 'collate_agree.csv' is the file from oracle experiment. system1 and system2 will be name of two systems. voting_output.csv is the output of voting system.
+
+Voting will query system1 and system2 in parallel. It will then pick the answer to use based on the empirically measured precision value associated with the system1 confidence value of the top class, and the empirically measured precision value associated with the system2 score of the top document.
+
 
 ### NLC as a router: 
