@@ -20,7 +20,7 @@ Now using 'qa-pairs.csv', questions can be asked to various system to get answer
 
     After creating NLC instance note credentials such as url, username and password.
 
-3a. train NLC:
+    3a. train NLC:
 
         themis answer nlc train <url> <username> <password> <truth.csv> <model-name>
 
@@ -28,7 +28,7 @@ Now using 'qa-pairs.csv', questions can be asked to various system to get answer
 
     This command will generate ‘classifier id’ which will be used in the testing step.
 
-3b. test NLC:
+    3b. test NLC:
 
         themis answer nlc use <url> <username> <password> <qa-pairs.csv> <answers.nlc.csv> <classifier id> <corpus.csv>
 
