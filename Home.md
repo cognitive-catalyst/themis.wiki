@@ -6,7 +6,7 @@ This module is used to compare various question-answering technologies and plot 
 
 2. [Ask Questions to Various Systems](https://github.com/cognitive-catalyst/themis/wiki/Query-to-Various-Systems)
 
-3.[Submit Answers to Annotation Assist](https://github.com/cognitive-catalyst/themis/wiki/Submit-Answers-to-Annotation-Assist)
+3. [Submit Answers to Annotation Assist](https://github.com/cognitive-catalyst/themis/wiki/Submit-Answers-to-Annotation-Assist)
 
 4. [Orchestration](https://github.com/cognitive-catalyst/themis/wiki/Orchestrations)
 
