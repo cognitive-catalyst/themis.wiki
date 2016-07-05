@@ -20,7 +20,7 @@ First signup on Bluemix and create NLC instance on Bluemix by following steps on
 
 After creating NLC instance note credentials such as url, username and password.
 
-    ###3a. train NLC:
+###3a.train NLC:
 
         themis answer nlc train <url> <username> <password> <truth.csv> <model-name>
 
@@ -28,7 +28,7 @@ here, url, username and passwords are the credentials from NLC instance on bluem
 
 This command will generate ‘classifier id’ which will be used in the testing step.
 
-   ###3b. test NLC:
+###3b. test NLC:
 
         themis answer nlc use <url> <username> <password> <qa-pairs.csv> <answers.nlc.csv> <classifier id> <corpus.csv>
 
