@@ -8,6 +8,7 @@ This module is used to compare various question-answering technologies and plot 
 
 -[Submit Answers to Annotation Assist](https://github.com/cognitive-catalyst/themis/wiki/Submit-Answers-to-Annotation-Assist)
 
+-[Orchestration](https://github.com/cognitive-catalyst/themis/wiki/Orchestrations)
+
 -[Analyze Results](https://github.com/cognitive-catalyst/themis/wiki/Analyze-Results)
 
--[Orchestration](https://github.com/cognitive-catalyst/themis/wiki/Orchestrations)
