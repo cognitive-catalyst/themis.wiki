@@ -16,7 +16,7 @@ Now using 'qa-pairs.csv', questions can be asked to various system to get answer
 
 3. Query NLC:
 
-    First signup on Bluemix and create NLC instance on bluemix by following steps on https://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/nl-classifier/get_start.shtml
+    First signup on Bluemix and create NLC instance on Bluemix by following steps on [Natural language Classifier](https://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/nl-classifier/get_start.shtml)
 
     After creating NLC instance note credentials such as url, username and password.
 
