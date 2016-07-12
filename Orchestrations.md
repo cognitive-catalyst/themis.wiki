@@ -22,7 +22,7 @@ This command will generate output file as 'collate_agree_oracle.csv' which will 
 
 Note: this combination command is applicable for more than two systems as well.
 
-## Three orchestration scheme:
+## Three orchestration schemes:
 
 'collate_agree.csv' from oracle experiment serves as an input in three orchestration schemes to determine which system will answer a question posted by user. It is assumed that only two systems are considered for this orchestrations.
 
