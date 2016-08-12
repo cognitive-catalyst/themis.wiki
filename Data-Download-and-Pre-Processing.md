@@ -2,6 +2,10 @@ Answers from all QA Systems along with questions and confidence can be put toget
 
 Frequency of questions being asked to QA system is an important factor. `qa-pairs.csv` with frequency as a field will be useful for future comparison.
 
+Along with qa-paris if multiple systems are to be trained on the ground truth, it is necessary that ground truth for training modle should be common for all systems.`truth.csv` should contain Question ID, Question and Answer/Answer ID. If truth file is created with Answer ID then `corpus.csv` should have mapping of Answer ID to the Answers. Here `corpus.csv` is the whole data-set which is used to answer any question asked to QA System.
+
+For this particular experiment, we have used data from Watson Experience Manager(XMGR). `corpus.csv`,`truth.csv` and  `qa-pairs.csv` can be generated from the user logs at client location. Following is the process to download and process the raw data into above mentioned files. But this toolkit can be used to deal with any data format which can be classified as `corpus.csv`,`truth.csv` and  `qa-pairs.csv`.
+
 Steps for pre-processing:
 
 1. Download the corpus file:
