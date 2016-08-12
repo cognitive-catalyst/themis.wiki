@@ -7,10 +7,10 @@ Once answers from all QA Systems are derived with common style score, it is impe
 
 This toolkit uses two cognitive metrics to measure the performance. Each point on the lines of these curves corresponds to a unique confidence (or score) returned by the system on the test data set.
 
-1. Precision Curve:
+1.Precision Curve:
 
 This metrics is used to measure ability of the system to answer in purview questions.A strong negative slope on the precision curve denotes that the score or confidence is highly correlated with the probability the answer is correct.
 
-2. ROC Curve:
+2.ROC Curve:
 
 This metrics is used to represent the ability of the system to correctly detect out of purview questions. In this experiment, idea of ROC curve analysis is extended to question answering by considering the accuracy of an answer to an in purview question along the y-axis as the “True Positive Rate (TPR),” and the “False Positive Rate (FPR)” on the x-axis is the probability that the system will return an answer to an out of purview question, which is by definition incorrect.
