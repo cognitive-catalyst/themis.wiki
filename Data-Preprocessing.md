@@ -1,4 +1,8 @@
-Steps for preprocessing:
+Answers from all QA Systems along with questions and confidence can be put together into one csv file. For each system there will be separate csv file with Question, Top Answer Text and Top Answer Confidence fields. Let's refer this file as `qa-pairs.csv` now onward.
+
+Frequency of questions being asked to QA system is an important factor. `qa-pairs.csv` with frequency as a field will be useful for future comparison.
+
+Steps for pre-processing:
 
 1. Download the corpus file:
 
