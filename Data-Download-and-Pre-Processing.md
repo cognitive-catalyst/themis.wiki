@@ -6,7 +6,7 @@ Along with qa-paris if multiple systems are to be trained on the ground truth, i
 
 For this particular experiment, we have used data from Watson Experience Manager(XMGR). `corpus.csv`,`truth.csv` and  `qa-pairs.csv` can be generated from the user logs at client location. Following is the process to download and process the raw data into above mentioned files. But this toolkit can be used to deal with any data format which can be classified as `corpus.csv`,`truth.csv` and  `qa-pairs.csv`.
 
-Steps for pre-processing:
+Steps for pre-processing using Watson Experience Manager:
 
 1. Download the corpus file:
 
